@@ -41,3 +41,58 @@
   gap: 20px;
   font-size: 25px;
 }
+/* hero -container  */
+.hero {
+  background: #e8e6de;
+}
+.hero-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.hero-right img {
+  width: 460px;
+  height: auto;
+}
+.hero-left {
+  padding: 197px 0 249px 0;
+}
+.hero-left h1 {
+  width: 500px;
+  color: #503217;
+  font-weight: 500;
+  font-style: Medium;
+  font-size: 60px;
+  line-height: 110%;
+  letter-spacing: 0%;
+}
+.header-p {
+  color: #8f7d6a;
+  width: 400px;
+  margin: 20px 0 60px 0;
+  font-family: Sans Serif Collection;
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 18px;
+  line-height: 150%;
+  letter-spacing: 0%;
+}
+.hero-left a {
+  background-color: #503217;
+  color: #e8e6de;
+  padding: 10px 20px;
+  display: flex;
+  gap: 10px;
+  border-radius: 10px;
+  width: fit-content;
+  align-items: center;
+  text-decoration: none;
+}
+ .hero{
+     position: relative;
+ }
+ .hero-shadow{
+     width:200px;
+     position: absolute;
+    bottom: 80px;
+}
