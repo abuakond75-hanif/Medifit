@@ -128,3 +128,139 @@
   padding: 10px;
   box-shadow: #8f7d6a;
 }
+.product{
+display: flex;
+justify-content:space-between;
+margin: auto;
+/* padding: 100px 230px 85px 250px ; */
+ padding: 12px 37px 90px 32px;
+
+}
+.product-1 {
+  box-shadow: #e8e6de;
+  border: 1.4px rgb(230, 225, 225) solid;
+  padding: 25px;
+}
+.product-1 .btn-1 {
+  background-color: rgba(211, 116, 74, 1);
+  color: rgba(255, 255, 255, 1);
+  font-weight: 400;
+  size: 13px;
+}
+.product-1 .product-head {
+  color: #503217;
+  font-weight: 500;
+  font-style: Medium;
+  font-size: 24px;
+  line-height: 150%;
+  letter-spacing: 0%;
+  padding: 60px 40px;
+}
+.product-1 .button {
+  color: #8f7d6a;
+  font-weight: 500;
+  font-style: Medium;
+  font-size: 18px;
+  line-height: 150%;
+  letter-spacing: 0%;
+  vertical-align: bottom;
+  text-decoration: underline;
+}
+.latest-product{
+  display: flex;
+  justify-content: space-between;
+  margin: auto;
+  gap: 20px;
+  
+  
+
+}
+.latest-product-1{
+width: 280;
+opacity: 1;
+border-radius: 10px solid rgb(13, 9, 88);
+}
+.latest-underh5{
+  color: #503217;
+font-weight: 500;
+font-style: Medium;
+font-size: 24px;
+line-height: 150%;
+letter-spacing: 0%;
+
+
+}
+.latest-inderp{
+  color:#8F7D6A;
+font-weight: 500;
+font-style: Medium;
+font-size: 18px;
+line-height: 150%;
+letter-spacing: 0%;
+vertical-align: bottom;
+text-decoration: underline;
+
+}
+.rest{
+background-color: #F2F2F2;
+display: flex;
+justify-content: space-between;
+width: 1100;
+height: 140;
+top: 2628px;
+left: 311px;
+opacity: 1;
+border-radius: 10px;
+padding: 135px 270px 130px 260px ;
+margin: auto;
+}
+.re1{
+color:#503217;
+width: 389px ;
+height: 115.77156829833984px;
+top: 2640px;
+left: 341px;
+opacity: 1;
+padding: 12px 37px 14px 20px;
+}
+.rel .h5{
+  color:#503217;
+font-weight: 500;
+font-style: Medium;
+font-size: 18px;
+line-height: 150%;
+letter-spacing: 0%;
+
+}
+.rel .p{
+  color:#8F7D6A;
+font-weight: 400;
+font-style: Regular;
+font-size: 16px;
+line-height: 150%;
+letter-spacing: 0%;
+
+}
+.explore{
+  display: flex;
+  justify-content: space-between;
+  border-radius: 10px;
+  margin:0;
+  width: 900px ;
+  top: 2028px;
+   opacity: 1;
+
+}
+.explore-product{
+  padding:48px 32px;
+}
+.explore-product1{
+  display: flex;
+  justify-content: space-between;
+}
+
+
+
+
+
+
